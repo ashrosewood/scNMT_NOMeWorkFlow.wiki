@@ -1,6 +1,6 @@
-Counts Stats
+## Counts Stats
 This step takes the report created in the previous step as input and runs a number of QC processes on it. It outputs two tables and a number of plots. The two tables it outputs are a sample stats table and a sample read report table. The sample stats table contains, for each cell, the context, the coverage of that context, and the mean methylation/accessibility of that context for that cell. The read report contains the cell, the total number of reads for that cell, the total number of mapped reads for that cell, and the percentage of mapped reads. The first set of plots are a series of coverage plots. These plots tell you the read coverage of the different contexts. There are also a number of plots that show mean rates. This tells us the mean amount of methylation and accessibility of these cells. These are important because the whole analysis is based on these methylated/accessible sites, so if we have a low rate of them the analysis will suffer.
 
-Methylation Accessibility QC
+## Methylation Accessibility QC
 This step takes the same original report as input and does similar things to the previous rule. However, this time we will use the plots to filter out cells that perform poorly. It outputs the same plots as before, but this time includes cutoff lines (that can be adjusted) that show which cells are not passing QC and why. It then outputs a new sample stats and sample read report table that includes whether or not the cell passed QC.
 
